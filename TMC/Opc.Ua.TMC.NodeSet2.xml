@@ -773,12 +773,12 @@
   <UADataType NodeId="ns=1;i=3003" BrowseName="1:DataDescriptionType">
     <DisplayName>DataDescriptionType</DisplayName>
     <Description>The metadata (i.e. the complete identification except for the actual value) that describes one setting parameter.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.3.3.3</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5001</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5002</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.3.3.3</Documentation>
     <Definition Name="1:DataDescriptionType">
       <Field Name="ID" DataType="String">
         <Description>Id of the data point.</Description>
@@ -833,12 +833,12 @@
   </UAVariable>
   <UADataType NodeId="ns=1;i=3004" BrowseName="1:DataSetEntryType">
     <DisplayName>DataSetEntryType</DisplayName>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.7.3.1</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5003</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5004</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.7.3.1</Documentation>
     <Definition Name="1:DataSetEntryType">
       <Field Name="ID" DataType="String" />
       <Field Name="Value" />
@@ -869,12 +869,12 @@
   <UADataType NodeId="ns=1;i=3021" BrowseName="1:DataSetListType">
     <DisplayName>DataSetListType</DisplayName>
     <Description>Contains the description and other necessary metadata of the complete set of machine settigns required for production.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.3.3.3</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5064</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5065</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.3.3.3</Documentation>
     <Definition Name="1:DataSetListType">
       <Field Name="DataSetListId" DataType="String">
         <Description>The Id for the data set list.</Description>
@@ -912,12 +912,12 @@
   <UADataType NodeId="ns=1;i=3018" BrowseName="1:DataSetType">
     <DisplayName>DataSetType</DisplayName>
     <Description>Complete set of settings values required to run production.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.7.3.1</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5045</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5046</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.7.3.1</Documentation>
     <Definition Name="1:DataSetType">
       <Field Name="DataSetId" DataType="String">
         <Description>Unique identifier for the data set.</Description>
@@ -957,12 +957,12 @@
   </UAVariable>
   <UADataType NodeId="ns=1;i=3024" BrowseName="1:IOMetaType">
     <DisplayName>IOMetaType</DisplayName>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.13.4.6</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5140</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5169</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.13.4.6</Documentation>
     <Definition Name="1:IOMetaType">
       <Field Name="Description" DataType="String" />
       <Field Name="Address" DataType="String" />
@@ -993,12 +993,12 @@
   </UAVariable>
   <UADataType NodeId="ns=1;i=3034" BrowseName="1:IOPointType">
     <DisplayName>IOPointType</DisplayName>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.13.4.6</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5251</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5252</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.13.4.6</Documentation>
     <Definition Name="1:IOPointType">
       <Field Name="IOPointMeta" DataType="IOMetaType" IsOptional="true" />
       <Field Name="IOPointValue" DataType="IOValueType" IsOptional="true" />
@@ -1028,12 +1028,12 @@
   </UAVariable>
   <UADataType NodeId="ns=1;i=3033" BrowseName="1:IOValueType">
     <DisplayName>IOValueType</DisplayName>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.13.4.6</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5170</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5226</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.13.4.6</Documentation>
     <Definition Name="1:IOValueType">
       <Field Name="TimeStamp" DataType="UtcTime" />
       <Field Name="RawValue" />
@@ -1065,12 +1065,12 @@
   <UADataType NodeId="ns=1;i=3013" BrowseName="1:LoadUnloadPointType">
     <DisplayName>LoadUnloadPointType</DisplayName>
     <Description>A physical location in the machine module where input materials can be loaded.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.4.3.2</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5039</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5040</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.4.3.2</Documentation>
     <Definition Name="1:LoadUnloadPointType">
       <Field Name="ID" DataType="String">
         <Description>A unique ID that identifies the loading point. A barcode carrying the Id shall be generated and properly stuck at the loading point to facilitate automatic identification via bar code scanning.</Description>
@@ -1109,12 +1109,12 @@
   </UAVariable>
   <UADataType NodeId="ns=1;i=3014" BrowseName="1:MaterialStorageBufferDataType">
     <DisplayName>MaterialStorageBufferDataType</DisplayName>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.4.3.3</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5041</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5042</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.4.3.3</Documentation>
     <Definition Name="1:MaterialStorageBufferDataType">
       <Field Name="ID" DataType="String" />
       <Field Name="MES_ID" DataType="String" />
@@ -1149,12 +1149,12 @@
   <UADataType NodeId="ns=1;i=3010" BrowseName="1:MaterialType">
     <DisplayName>MaterialType</DisplayName>
     <Description>Describes a material (raw, semi, finished) in the production process.The information shall be made consistent with the ERP system's description.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.4.3.2</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5007</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5008</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.4.3.2</Documentation>
     <Definition Name="1:MaterialType">
       <Field Name="Group" DataType="String">
         <Description>Material group of the material.</Description>
@@ -1198,12 +1198,12 @@
   </UAVariable>
   <UADataType NodeId="ns=1;i=3002" BrowseName="1:MessageType">
     <DisplayName>MessageType</DisplayName>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.2.3.4</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5036</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5037</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.2.3.4</Documentation>
     <Definition Name="1:MessageType">
       <Field Name="ID" DataType="String" />
       <Field Name="LocalText" DataType="LocalizedText" />
@@ -1233,12 +1233,12 @@
   </UAVariable>
   <UADataType NodeId="ns=1;i=3029" BrowseName="1:RootCauseMessageType">
     <DisplayName>RootCauseMessageType</DisplayName>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.3.3.5</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5144</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5145</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=3002</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.3.3.5</Documentation>
     <Definition Name="1:RootCauseMessageType">
       <Field Name="GroupId" DataType="String" />
     </Definition>
@@ -1267,12 +1267,12 @@
   </UAVariable>
   <UADataType NodeId="ns=1;i=3009" BrowseName="1:MethodExecutionFeedbackType">
     <DisplayName>MethodExecutionFeedbackType</DisplayName>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.2.3.4</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5052</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5055</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.2.3.4</Documentation>
     <Definition Name="1:MethodExecutionFeedbackType">
       <Field Name="Success" DataType="Boolean" />
       <Field Name="Message" DataType="MessageType" ValueRank="1" />
@@ -1302,12 +1302,12 @@
   </UAVariable>
   <UADataType NodeId="ns=1;i=3016" BrowseName="1:POType">
     <DisplayName>POType</DisplayName>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.6.3.1</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5043</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5044</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.6.3.1</Documentation>
     <Definition Name="1:POType">
       <Field Name="Number" DataType="String" />
       <Field Name="ProducedMaterial" DataType="MaterialType" />
@@ -1343,12 +1343,12 @@
   </UAVariable>
   <UADataType NodeId="ns=1;i=3030" BrowseName="1:RootCauseGroupType">
     <DisplayName>RootCauseGroupType</DisplayName>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.3.3.6</Documentation>
     <References>
       <Reference ReferenceType="HasEncoding">ns=1;i=5146</Reference>
       <Reference ReferenceType="HasEncoding">ns=1;i=5147</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=22</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.3.3.6</Documentation>
     <Definition Name="1:RootCauseGroupType">
       <Field Name="Id" DataType="String" />
       <Field Name="ParentId" DataType="String" />
@@ -2114,71 +2114,71 @@
   <UAReferenceType NodeId="ns=1;i=4002" BrowseName="1:ConnectsTo" Symmetric="true">
     <DisplayName>ConnectsTo</DisplayName>
     <Description>The OPC UA Reference Type ConnectsTo is used to describe the control networks connecting control devices. The OPC UA Reference Type ConnectsTo is used to describe the control networks connecting control devices. </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.7</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=32</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.7</Documentation>
     <InverseName>ConnectsToParent</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4006" BrowseName="1:FlowsTo">
     <DisplayName>FlowsTo</DisplayName>
     <Description>Connects the output of a machine module to the next downstream machine module that the output flows to</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.2</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=32</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.2</Documentation>
     <InverseName>FlowsFrom</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4009" BrowseName="1:HasUIShapeSelector">
     <DisplayName>HasUIShapeSelector</DisplayName>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.8</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=32</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.8</Documentation>
     <InverseName>SelectsUIShape</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4005" BrowseName="1:IsControlledBy">
     <DisplayName>IsControlledBy</DisplayName>
     <Description>The OPC UA Reference Type IsControlledBy is used to link the controlled machine module to the controlling device. The OPC UA Reference Type IsControlledBy is used to link the controlled machine module to the controlling device. </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.3</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=32</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.3</Documentation>
     <InverseName>Controls</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4010" BrowseName="1:IsDisplayedBy">
     <DisplayName>IsDisplayedBy</DisplayName>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.9</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=32</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.9</Documentation>
     <InverseName>Displays</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4004" BrowseName="1:IsInstalledOn">
     <DisplayName>IsInstalledOn</DisplayName>
     <Description>The OPC UA Reference Type IsInstalledOn is used to link the installed software package to the hardware hosting the software package. The OPC UA Reference Type IsInstalledOn is used to link the installed software package to the hardware hosting the software package. </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.4</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=32</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.4</Documentation>
     <InverseName>Hosts</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4007" BrowseName="1:Precedes">
     <DisplayName>Precedes</DisplayName>
     <Description>The OPC UA Reference Type Precedes is used to create an ordering among objects when the Reference Type FlowsTo does not resolve ambiguity. The OPC UA Reference Type Precedes is used to create an ordering among objects when the Reference Type FlowsTo does not resolve ambiguity. </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.5</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=32</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.5</Documentation>
     <InverseName>IsPrecededBy</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4003" BrowseName="1:TriggersRejection">
     <DisplayName>TriggersRejection</DisplayName>
     <Description>The OPC UA Reference Type TriggersRejection is used to identify the causal link between product defect sensing and product rejection.The OPC UA Reference Type TriggersRejection is used to identify the causal link between product defect sensing and product rejection.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.6</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=32</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#7.6</Documentation>
     <InverseName>TriggeredByDetection</InverseName>
   </UAReferenceType>
   <UAVariableType NodeId="ns=1;i=2003" BrowseName="1:MaterialQuantityType" DataType="Double">
@@ -2187,12 +2187,12 @@
 The OPC UA Variable Type MaterialQuantityType describes the quantity of a given material in a suitable unit of measure.
 The OPC UA Variable Type MaterialQuantityType describes the quantity of a given material in a suitable unit of measure.
 </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#8.1.2</Documentation>
     <References>
       <Reference ReferenceType="HasProperty">ns=1;i=6823</Reference>
       <Reference ReferenceType="HasProperty">ns=1;i=6822</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=2365</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#8.1.2</Documentation>
     <Value>
       <uax:Double xmlns:uax="http://opcfoundation.org/UA/2008/02/Types.xsd">0</uax:Double>
     </Value>
@@ -2242,11 +2242,11 @@ The Property UoM specifies the unit of measure used to quantify the material qua
   <UAVariableType NodeId="ns=1;i=2005" BrowseName="1:MaterialQuantitiesType" DataType="Double" ValueRank="-2">
     <DisplayName>MaterialQuantitiesType</DisplayName>
     <Description>The OPC UA Variable Type MaterialQuantitiesType describes the quantity of a given material in both base unit of measure (Variable QuantityInBUoM) and, optionally, in logistics unit of measure (Variable QuantityInLUoM).</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#8.2.2</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=2003</Reference>
       <Reference ReferenceType="HasComponent">ns=1;i=7374</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#8.2.2</Documentation>
     <Value>
       <uax:Double xmlns:uax="http://opcfoundation.org/UA/2008/02/Types.xsd">0</uax:Double>
     </Value>
@@ -2313,11 +2313,11 @@ The Property UoM specifies the unit of measure used to quantify the material qua
     <Description>The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the type of material and its quantity expressed both in base unit of measure and logistics unit of measure.
 The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the type of material and its quantity expressed both in base unit of measure and logistics unit of measure.
 </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#8.3.2</Documentation>
     <References>
       <Reference ReferenceType="HasProperty">ns=1;i=6668</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=2005</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#8.3.2</Documentation>
     <Value>
       <uax:Double xmlns:uax="http://opcfoundation.org/UA/2008/02/Types.xsd">0</uax:Double>
     </Value>
@@ -2362,10 +2362,10 @@ The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the 
     <DisplayName>MaterialRateType</DisplayName>
     <Description>The OPC UA Variable Type MaterialRateType describes a material flow or consumption/production rate. The Value of the Variable represents the quantity of the material flowed in 60 seconds.
 </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#8.4.2</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=2005</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#8.4.2</Documentation>
     <Value>
       <uax:Double xmlns:uax="http://opcfoundation.org/UA/2008/02/Types.xsd">0</uax:Double>
     </Value>
@@ -2380,6 +2380,7 @@ The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the 
     <DisplayName>ControlModeChangeLogType</DisplayName>
     <Description>The ControlModeChangeLogType is used to log changes of the ControlMode Property of the machine module. The ControlMode property is contained in the LiveStatus object of the MachineModule. 
 </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.2</Documentation>
     <References>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=1005</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=1006</Reference>
@@ -2387,7 +2388,6 @@ The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the 
       <Reference ReferenceType="HasComponent">ns=1;i=6103</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=5126</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.2</Documentation>
   </UAObjectType>
   <UAVariable NodeId="ns=1;i=6104" BrowseName="1:NewControlMode" ParentNodeId="ns=1;i=1010" DataType="ControlModeEnumeration" AccessLevel="3" UserAccessLevel="3">
     <DisplayName>NewControlMode</DisplayName>
@@ -2409,6 +2409,7 @@ The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the 
     <DisplayName>DataSetChangeLogType</DisplayName>
     <Description> DataSetChangeLogType is used to log changes to the values of the parameters contained in the DataSet. The DataSet is contained in the Setup object of the MachineModule.
 </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.3</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=1006</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=1016</Reference>
@@ -2416,7 +2417,6 @@ The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the 
       <Reference ReferenceType="HasComponent">ns=1;i=6178</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=5056</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.3</Documentation>
   </UAObjectType>
   <UAVariable NodeId="ns=1;i=6179" BrowseName="1:NewDataSet" ParentNodeId="ns=1;i=1017" DataType="DataSetType" AccessLevel="3" UserAccessLevel="3">
     <DisplayName>NewDataSet</DisplayName>
@@ -2462,6 +2462,7 @@ The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the 
     <DisplayName>DefectDetectedLogType</DisplayName>
     <Description>The DefectDetectedLogType is used for the logging defect detection by a DefectDetectionSensor of a MachineModule. 
 </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.4</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=1006</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=1025</Reference>
@@ -2470,7 +2471,6 @@ The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the 
       <Reference ReferenceType="HasProperty">ns=1;i=6276</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=5131</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.4</Documentation>
   </UAObjectType>
   <UAVariable NodeId="ns=1;i=6277" BrowseName="1:DefectEU" ParentNodeId="ns=1;i=1026" DataType="EUInformation" ValueRank="1" AccessLevel="3" UserAccessLevel="3">
     <DisplayName>DefectEU</DisplayName>
@@ -2512,18 +2512,19 @@ The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the 
     <DisplayName>DefectDetectionSensorDisabledLogType</DisplayName>
     <Description>When the DefectDetectionMode of a DefectDetectionSensor changes value to false, the DefectDetectionSensorDisabledLogType is fired.
 </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.5</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=1006</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=1025</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=5131</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=6901</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.5</Documentation>
   </UAObjectType>
   <UAObjectType NodeId="ns=1;i=1024" BrowseName="1:DowntimeLogType">
     <DisplayName>DowntimeLogType</DisplayName>
     <Description>The DowntimeLog event captures the complete information about the downtime which is logged when the stop reason is not any more active, i.e. after a clear/reset command. The root cause, as identified by the user, is also reported for downtimes longer than a microstop.
 </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.6</Documentation>
     <References>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=1005</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=1006</Reference>
@@ -2533,7 +2534,6 @@ The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the 
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=5126</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=6728</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.6</Documentation>
   </UAObjectType>
   <UAVariable NodeId="ns=1;i=6252" BrowseName="1:Duration" ParentNodeId="ns=1;i=1024" DataType="Duration" AccessLevel="3" UserAccessLevel="3">
     <DisplayName>Duration</DisplayName>
@@ -2586,6 +2586,7 @@ The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the 
     <DisplayName>GoodOutputProducedLogType</DisplayName>
     <Description>When the GoodProductMasterTotal of the Production object of a MachineModule increases its value, the GoodMaterialProducedLogType is fired.
 </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.7</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=1006</Reference>
       <Reference ReferenceType="HasComponent">ns=1;i=6284</Reference>
@@ -2593,7 +2594,6 @@ The OPC UA Variable Type MaterialLotType describes a lot of materials, i.e. the 
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=1037</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=5253</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.7</Documentation>
   </UAObjectType>
   <UAVariable NodeId="ns=1;i=6284" BrowseName="1:QuantityProduced" ParentNodeId="ns=1;i=1030" DataType="Double" AccessLevel="3" UserAccessLevel="3">
     <DisplayName>QuantityProduced</DisplayName>
@@ -2893,13 +2893,13 @@ The Property UoM specifies the unit of measure used to quantify the material qua
     <DisplayName>IntegrityRejectedMaterialLogType</DisplayName>
     <Description>The IntegrityRejectedMaterialLogType Event is triggered when a presented material is rejected at an object of type MaterialLoadingPointType because of a failed material integrity check.
 </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.20</Documentation>
     <References>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=1003</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=1006</Reference>
       <Reference ReferenceType="HasComponent">ns=1;i=7580</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=5124</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.20</Documentation>
   </UAObjectType>
   <UAVariable NodeId="ns=1;i=7580" BrowseName="1:RejectedLot" ParentNodeId="ns=1;i=1039" DataType="Double" AccessLevel="3" UserAccessLevel="3">
     <DisplayName>RejectedLot</DisplayName>
@@ -3052,13 +3052,13 @@ The Property UoM specifies the unit of measure used to quantify the material qua
     <DisplayName>LoadingPointIsUnloadedLogType</DisplayName>
     <Description>The LoadingPointIsUnloaded Event is used for logging that some moterial is unloaded from the loading point.
 </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.8</Documentation>
     <References>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=1003</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=1006</Reference>
       <Reference ReferenceType="HasComponent">ns=1;i=6130</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=5124</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.8</Documentation>
   </UAObjectType>
   <UAVariable NodeId="ns=1;i=6130" BrowseName="1:MaterialQuantity" ParentNodeId="ns=1;i=1032" DataType="Double" AccessLevel="3" UserAccessLevel="3">
     <DisplayName>MaterialQuantity</DisplayName>
@@ -3211,6 +3211,7 @@ The Property UoM specifies the unit of measure used to quantify the material qua
     <DisplayName>MachineModuleSpecificationChangeLogType</DisplayName>
     <Description>The MachineModuleSpecificationChange Event is used for logging the changes of Specification object of a MachineModule.
 </Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.9</Documentation>
     <References>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=1002</Reference>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=1006</Reference>
@@ -3219,7 +3220,6 @@ The Property UoM specifies the unit of measure used to quantify the material qua
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=5079</Reference>
       <Reference ReferenceType="GeneratesEvent" IsForward="false">ns=1;i=5122</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/TMC/docs/#6.19.9</Documentation>
   </UAObjectType>
   <UAObject NodeId="ns=1;i=5079" BrowseName="1:OldSpecification" ParentNodeId="ns=1;i=1022">
     <DisplayName>OldSpecification</DisplayName>

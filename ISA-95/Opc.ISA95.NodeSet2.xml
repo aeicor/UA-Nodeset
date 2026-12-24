@@ -77,172 +77,172 @@
   <UAReferenceType NodeId="ns=1;i=4714" BrowseName="1:MadeUpOf" IsAbstract="true">
     <DisplayName>MadeUpOf</DisplayName>
     <Description>This ReferenceType is used to describe a shared aggregation</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.1</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=44</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.1</Documentation>
     <InverseName>ContainedBy</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4910" BrowseName="1:HasISA95ClassProperty">
     <DisplayName>HasISA95ClassProperty</DisplayName>
     <Description>This ReferenceType is used to describe the ownership of an ISA95ClassProperty</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.2</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=47</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.2</Documentation>
     <InverseName>ISA95ClassPropertyOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=2009" BrowseName="1:HasISA95Property">
     <DisplayName>HasISA95Property</DisplayName>
     <Description>This ReferenceType is used to describe the ownership of ISA-95 Property</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.3</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=47</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.3</Documentation>
     <InverseName>ISA95PropertyOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4713" BrowseName="1:HasISA95Attribute">
     <DisplayName>HasISA95Attribute</DisplayName>
     <Description>This ReferenceType indicates an ownership of ISA95Attribute</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.4</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=47</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.4</Documentation>
     <InverseName>ISA95AttributeOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4911" BrowseName="1:HasCDTSupplemental">
     <DisplayName>HasCDTSupplemental</DisplayName>
     <Description>This ReferenceType indicates an ownership of supplemental elements regarding CDT</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.5</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=46</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.5</Documentation>
     <InverseName>CDTSupplementalOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4912" BrowseName="1:DefinedBy" IsAbstract="true">
     <DisplayName>DefinedBy</DisplayName>
     <Description>This ReferenceType is used to describe a categorization of the SourceNode</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.7</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=32</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.7</Documentation>
     <InverseName>DefinitionOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4913" BrowseName="1:TestedBy" IsAbstract="true">
     <DisplayName>TestedBy</DisplayName>
     <Description>A reference that is used to describe an ISA-95 Test Specification that is associated with the SourceNode</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.8</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=32</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.8</Documentation>
     <InverseName>TestSpecificationOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4914" BrowseName="1:ImplementedBy">
     <DisplayName>ImplementedBy</DisplayName>
     <Description>A reference that is used to describe a relationship between ISA95Equipment and ISA95PhysicalAsset.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.9</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=32</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.9</Documentation>
     <InverseName>ImplementationOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4915" BrowseName="1:HasTestResult">
     <DisplayName>HasTestResult</DisplayName>
     <Description>A reference that is used to describe the test results that are associated with an ISA95Property.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.10</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=46</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.10</Documentation>
     <InverseName>TestResultOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=5114" BrowseName="1:LocatedIn">
     <DisplayName>LocatedIn</DisplayName>
     <Description>A reference that is used to describe the test results that are associated with an ISA95Property.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.6</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=46</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.6</Documentation>
     <InverseName>LocationOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4916" BrowseName="1:ResultsForSpecification">
     <DisplayName>ResultsForSpecification</DisplayName>
     <Description>A reference that is used to describe the test results that are associated with an ISA95Property.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.11</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=32</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.2.11</Documentation>
     <InverseName>TestResultOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4917" BrowseName="1:DefinedByPersonnelClass">
     <DisplayName>DefinedByPersonnelClass</DisplayName>
     <Description>This ReferenceType is used to describe a categorization of the SourceNode.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.3.1</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=4912</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.3.1</Documentation>
     <InverseName>PersonnelClassOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4918" BrowseName="1:TestedByQualificationTest">
     <DisplayName>TestedByQualificationTest</DisplayName>
     <Description>This ReferenceType is used to describe a qualification test that is associated with the SourceNode.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.3.2</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=4913</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.3.2</Documentation>
     <InverseName>QualificationTestOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4919" BrowseName="1:DefinedByEquipmentClass">
     <DisplayName>DefinedByEquipmentClass</DisplayName>
     <Description>This ReferenceType is used to describe a categorization of the SourceNode.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.4.2</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=4912</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.4.2</Documentation>
     <InverseName>EquipmentClassOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4920" BrowseName="1:TestedByEquipmentTest">
     <DisplayName>TestedByEquipmentTest</DisplayName>
     <Description>This ReferenceType is used to describe a qualification test that is associated with the SourceNode.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.4.3</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=4913</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.4.3</Documentation>
     <InverseName>EquipmentTestOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=5115" BrowseName="1:MadeUpOfEquipment">
     <DisplayName>MadeUpOfEquipment</DisplayName>
     <Description>This ReferenceType is used to describe a shared aggregation</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.4.1</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=4714</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.4.1</Documentation>
     <InverseName>ContainedByEquipment</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4921" BrowseName="1:DefinedByPhysicalAssetClass">
     <DisplayName>DefinedByPhysicalAssetClass</DisplayName>
     <Description>This ReferenceType is used to describe a categorization of the SourceNode.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.5.2</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=4912</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.5.2</Documentation>
     <InverseName>PhysicalAssetClassOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4922" BrowseName="1:TestedByPhysicalAssetTest">
     <DisplayName>TestedByPhysicalAssetTest</DisplayName>
     <Description>This ReferenceType is used to describe a qualification test that is associated with the SourceNode</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.5.3</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=4913</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.5.3</Documentation>
     <InverseName>PhysicalAssetTestOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=5116" BrowseName="1:MadeUpOfPhysicalAsset">
     <DisplayName>MadeUpOfPhysicalAsset</DisplayName>
     <Description>This ReferenceType is used to describe a shared aggregation</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.5.1</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=4714</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.5.1</Documentation>
     <InverseName>ContainedByPhysicalAsset</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=5301" BrowseName="1:DefinedByMaterialDefinition">
@@ -256,19 +256,19 @@
   <UAReferenceType NodeId="ns=1;i=4924" BrowseName="1:TestedByMaterialTest">
     <DisplayName>TestedByMaterialTest</DisplayName>
     <Description>This ReferenceType is used to describe a MaterialTestSpecification that is associated with the SourceNode</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.6.3</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">ns=1;i=4913</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.6.3</Documentation>
     <InverseName>MaterialTestOf</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4925" BrowseName="1:AssembledFrom" IsAbstract="true">
     <DisplayName>AssembledFrom</DisplayName>
     <Description>This ReferenceType is used to describe the assemblies that compose a material, where the assemblies are other material.</Description>
+    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.6.4</Documentation>
     <References>
       <Reference ReferenceType="HasSubtype" IsForward="false">i=44</Reference>
     </References>
-    <Documentation>https://opcfoundation.github.io/UA-TypeRepository/ISA-95/docs/#9.6.4</Documentation>
     <InverseName>AssemblyTo</InverseName>
   </UAReferenceType>
   <UAReferenceType NodeId="ns=1;i=4926" BrowseName="1:AssembledFromDefinition">
